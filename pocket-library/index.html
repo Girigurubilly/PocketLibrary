@@ -32,6 +32,7 @@
         --music:#93302b;
         --transport:#33587e;
         --general:#5f6c46;
+        --italy:#8a5a2b;
         --radius:14px;
       }
       @media (prefers-color-scheme: dark){
@@ -56,6 +57,7 @@
           --music:#d96a5e;
           --transport:#7ea6cf;
           --general:#a3b184;
+          --italy:#c98f4e;
         }
       }
       *{box-sizing:border-box}
@@ -397,6 +399,7 @@
         cs: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 7V4M14 7V4M10 20v-3M14 20v-3M7 10H4M7 14H4M20 10h-3M20 14h-3"/></svg>',
         music: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg>',
         transport: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15l18-6-6.5 9.5-2.8-4.6L3 15Z"/><path d="M11.7 13.9L21 9"/></svg>',
+        italy: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 21V10l8-6 8 6v11"/><path d="M9 21v-6h6v6M12 4v3"/></svg>',
         general: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 4l2.2 5.3L20 10l-4.2 3.9L17 19.5 12 16.6 7 19.5l1.2-5.6L4 10l5.8-.7Z"/></svg>'
       };
 
@@ -597,6 +600,44 @@
                    tags:['碰撞示範','感應器圖'], kw:'safety airbag abs 安全 氣袋 輔助駕駛'})
               ]
             }
+          ]
+        },
+        {
+          id:'italy', name:'意大利藝術', en:'Italy & Art', color:'var(--italy)', hex:'#8a5a2b',
+          desc:'2026 年 12 月意大利之旅專卷：城市總覽加米蘭每個博物館與建築，一冊一地，剖面圖解與參觀路線。',
+          shelves:[
+            { name:'城市與總覽', en:'Cities & Overview', books:[
+              B({vol:'意大利 1', title:'意大利總覽', en:'Italy', status:'ready', href:'../italy-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'意大利藝術總覽：佛羅倫斯發明、米蘭買、羅馬放大——三城性格與年代線。', tags:['三城比較','藝術年代線','地區性格'], kw:'italy 意大利 義大利 藝術'}),
+              B({vol:'意大利 2', title:'米蘭', en:'Milan', status:'ready', href:'../milan-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'米蘭藝術卷：Duomo、Brera、Cenacolo 與運河——商業城市如何買下文藝復興。', tags:['Duomo 剖面','招牌作品','參觀路線'], kw:'milan milano 米蘭'}),
+              B({vol:'意大利 3', title:'佛羅倫斯', en:'Florence', status:'ready', href:'../florence-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'佛羅倫斯：Medici、Brunelleschi 穹頂與工坊競賽——文藝復興發源地。', tags:['雙層穹頂','Medici','大衛'], kw:'florence firenze 佛羅倫斯 翡冷翠'}),
+              B({vol:'意大利 4', title:'羅馬', en:'Rome', status:'ready', href:'../rome-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'羅馬藝術卷：競技場、萬神殿、梵蒂岡與巴洛克——教宗與帝國的放大鏡。', tags:['萬神殿剖面','西斯汀','巴洛克'], kw:'rome roma 羅馬'})
+            ]},
+            { name:'米蘭博物館與建築', en:'Milan Museums & Buildings', books:[
+              B({vol:'意大利 5', title:'布雷拉畫廊', en:'Pinacoteca di Brera', status:'ready', href:'../brera-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'耶穌會學院變畫廊：Mantegna、Raphael、Caravaggio 與《吻》。', tags:['參觀路線','代表作深睇'], kw:'brera 布雷拉'}),
+              B({vol:'意大利 6', title:'Novecento 博物館', en:'Museo del Novecento', status:'ready', href:'../novecento-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'Duomo 廣場上的 20 世紀意大利藝術：未來主義到 Fontana。', tags:['未來主義','頂層窗景'], kw:'novecento 現代藝術'}),
+              B({vol:'意大利 7', title:'Ambrosiana 畫廊', en:'Pinacoteca Ambrosiana', status:'ready', href:'../ambrosiana-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'1609 年的免費圖書館：Leonardo、Caravaggio《水果籃》、Raphael 草稿。', tags:['Leonardo','水果籃'], kw:'ambrosiana'}),
+              B({vol:'意大利 8', title:'Sforzesco 城堡', en:'Castello Sforzesco', status:'ready', href:'../castello-sforzesco-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'公爵堡壘四百年：Michelangelo 最後的 Rondanini Pietà。', tags:['Rondanini','城堡平面'], kw:'castello sforzesco 城堡'}),
+              B({vol:'意大利 9', title:'米蘭大教堂', en:'Milan Duomo', status:'ready', href:'../milan-duomo-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'六百年工程：尖塔森林、Madonnina、廣場與 Galleria。', tags:['哥德剖面','天台路線'], kw:'duomo 米蘭大教堂'}),
+              B({vol:'意大利 10', title:'最後晚餐', en:'Cenacolo Vinciano', status:'ready', href:'../cenacolo-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'Leonardo 壁畫十五分鐘：四組使徒、透視點與修復奇蹟。', tags:['透視圖','使徒手勢'], kw:'cenacolo last supper 最後晚餐 達文西'}),
+              B({vol:'意大利 11', title:'斯卡拉歌劇院', en:'La Scala', status:'ready', href:'../la-scala-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'包廂社交史與首演之夜：12 月 7 日開季的米蘭大事。', tags:['馬蹄形平面','首演清單'], kw:'la scala 斯卡拉 歌劇'}),
+              B({vol:'意大利 12', title:'Poldi Pezzoli', en:'Poldi Pezzoli Museum', status:'ready', href:'../poldi-pezzoli-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'貴族宅邸收藏：period room 裡的 Botticelli 與 Pollaiolo。', tags:['收藏家生平','一小時路線'], kw:'poldi pezzoli'}),
+              B({vol:'意大利 13', title:'考古＋San Maurizio', en:'Archeologico & San Maurizio', status:'ready', href:'../archeologico-san-maurizio-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'羅馬米蘭遺址與「米蘭西斯汀」壁畫，45 分鐘雙教堂。', tags:['地層圖','Luini 壁畫'], kw:'archeologico san maurizio 考古'}),
+              B({vol:'意大利 14', title:'Navigli 運河區', en:'Navigli', status:'ready', href:'../navigli-encyclopedia/', img:'data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27800%27%3E%3Crect%20width%3D%27600%27%20height%3D%27800%27%20fill%3D%27%238a5a2b%27/%3E%3Ccircle%20cx%3D%27300%27%20cy%3D%27300%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3Cpath%20d%3D%27M150%20560%20L300%20380%20L450%20560%20Z%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%276%27%20opacity%3D%27.7%27/%3E%3C/svg%3E', isNew:true,
+                 blurb:'運河、水閘與 aperitivo：米蘭人傍晚的生活地圖。', tags:['水閘剖面','路線圖'], kw:'navigli 運河'})
+            ]}
           ]
         },
         {
@@ -864,6 +905,7 @@
         { id:'cs', label:'電腦科學', hex:'#0e6e63' },
         { id:'music', label:'音樂', hex:'#93302b' },
         { id:'transport', label:'交通', hex:'#33587e' },
+        { id:'italy', label:'意大利藝術', hex:'#8a5a2b' },
         { id:'general', label:'通用書架', hex:'#5f6c46' },
         { id:'ready', label:'已出版' },
         { id:'soon', label:'即將推出' }
