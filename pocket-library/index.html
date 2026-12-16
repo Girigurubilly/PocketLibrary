@@ -1003,5 +1003,5 @@
       }
       searchInput.addEventListener('input', applyFilter);
     </script>
-  </body>
+  <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("../sw.js").then(function(){return navigator.serviceWorker.ready}).then(function(){var d=document.createElement("div");d.textContent="✓ 已快取，可離線閱讀";d.style.cssText="position:fixed;bottom:14px;right:14px;background:#1e2b26;color:#f3ecd9;padding:8px 12px;border-radius:999px;font-size:13px;z-index:9999;box-shadow:0 4px 14px rgba(0,0,0,.25)";document.body.appendChild(d);setTimeout(function(){d.remove()},4000)}).catch(function(){})}</script></body>
 </html>
