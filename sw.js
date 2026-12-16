@@ -1,6 +1,6 @@
 // Pocket Library offline cache — front door + Italy volumes precached,
 // everything else (older books, images, fonts) cached as you open it.
-const CACHE = 'pocket-library-v1';
+const CACHE = 'pocket-library-v2';
 const PRECACHE = [
   './',
   './pocket-library/',
@@ -18,7 +18,18 @@ const PRECACHE = [
   './la-scala-encyclopedia/',
   './poldi-pezzoli-encyclopedia/',
   './archeologico-san-maurizio-encyclopedia/',
-  './navigli-encyclopedia/'
+  './navigli-encyclopedia/',
+  './florence-duomo-encyclopedia/',
+  './uffizi-encyclopedia/',
+  './accademia-florence-encyclopedia/',
+  './medici-chapels-encyclopedia/',
+  './pitti-boboli-encyclopedia/',
+  './santa-croce-encyclopedia/',
+  './san-marco-florence-encyclopedia/',
+  './santa-maria-novella-encyclopedia/',
+  './palazzo-vecchio-encyclopedia/',
+  './bargello-encyclopedia/',
+  './santo-spirito-oltrarno-encyclopedia/'
 ];
 
 self.addEventListener('install', (event) => {
